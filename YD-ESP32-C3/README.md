@@ -1,27 +1,30 @@
-# AI-C3 - who manufactured this board?
+# AI-C3 / YD-ESP32-C3 — Manufacturer Notes
 
-In early 2023 I got a board with the name __AI-C3__ silkscreened on it like on this example:
+In early 2023 I got a board with the name **AI-C3** silkscreened on it:
 
 ![AI-C3](../docs/esp32_c3_aliexpress.jpg)
 
-It is still available with this mark at aliexpress. Early 2024 I got a version without any name on silkscreened. And then I found an offering by ShenYang TZT that had the mark __YD-ESP32-C3__ silkscreend. This matches the naming scheme of the __VCC-GND Studio__. They don't have his C3 board [on their website](http://vcc-gnd.com/) but on their [backup website](http://124.222.62.86/yd-data/YD-ESP32-C3/)
+It is still commonly sold under this marking on AliExpress. In early 2024 I also received an unbranded version with no name silkscreened on the PCB, and later found a listing by ShenYang TZT with **YD-ESP32-C3** silkscreened on the back. This matches the naming scheme of **VCC-GND Studio**. At the time it was not listed on [their main website](http://vcc-gnd.com/) but on their backup server (`http://124.222.62.86/yd-data/YD-ESP32-C3/`, may be offline).
 
-![board](11_board.png)
+![YD-ESP32-C3 board](11_board.png)
 
-## Aliexpress
+For CircuitPython support status, pinout, flashing instructions, and code examples, see the main [README.md](../README.md) and [`examples/`](../examples/).
 
-Here the offering on the official TZT 123 website: 
+## AliExpress (TZT 123)
 
-https://vi.aliexpress.com/item/1005006109704334.html
+Historical listing from TZT 123:
 
-## Source data from VCC-GND
+<https://vi.aliexpress.com/item/1005006109704334.html>
 
-[Schematics files](ESP32-C3-C/ESP32-C3-C-SCH.pdf) were created in January 2022. And the first mircopython test of the Neopixel connected to pin GPIO8 is dated from November 26, 2021.
+## Source Data from VCC-GND
 
-## Distributor TZT or ShengYang
+- [ESP32-C3-C schematics](ESP32-C3-C/ESP32-C3-C-SCH.pdf) and [YD-ESP32-C3 CH340 schematic](ESP32-C3-M/YD-ESP32-C3-CH340-SCH.pdf) were created in January 2022.
+- The bundled MicroPython test for the onboard WS2812 NeoPixel connected to `GPIO8` (`ESP32-C3-M/micropython-py-w2812.rar`) is dated November 26, 2021.
 
-Not sure if its different names for the same company. They work hard in Hongkong.
+## Distributor: TZT / ShengYang
 
-![TZT](TZT.png)  ![Sheng Yang](ShengYang.png)
+Not sure whether these are different names for the same company operating out of Hong Kong/Shenzhen.
 
-See [their company video](TZT.mp4)
+![TZT](TZT.png) ![Sheng Yang](ShengYang.png)
+
+See [their company video](TZT.mp4).

@@ -1,0 +1,6 @@
+# Copy this file to settings.toml on the ESP32-C3 filesystem
+# to enable CircuitPython Web Workflow (https://code.circuitpython.org).
+
+CIRCUITPY_WIFI_SSID = "your-wifi-ssid"
+CIRCUITPY_WIFI_PASSWORD = "your-wifi-password"
+CIRCUITPY_WEB_API_PASSWORD = "change-this-password"
