@@ -1,5 +1,8 @@
 # AI-C3 / YD-ESP32-C3
 
+![GitHub License](https://img.shields.io/github/license/kreier/AI-C3)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/AI-C3)
+
 Documentation, schematics, and CircuitPython examples for the **AI-C3** development board — a variant of **VCC-GND Studio's `YD-ESP32-C3`** (`ESP32-C3-MINI-1-N4`, 4 MB flash, dual USB-C, onboard WS2812 NeoPixel on `GPIO8`).
 
 ![AI-C3 purple PCB](docs/esp32_c3_aliexpress.jpg)
